@@ -1,4 +1,3 @@
-[[PageOutline]]
 
 This is a quick guide for setting up speeqe on your own servers. You can follow links for more details throughout this guide. 
 

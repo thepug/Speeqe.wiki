@@ -1,10 +1,9 @@
-*Welcome to Speeqe*
+h1 *Welcome to Speeqe*
 
 "Speeqe":http://www.speeqe.com is a web based, group chat client that works with the "XMPP/MUC":http://www.xmpp.org/extensions/xep-0045.html protocol. It is chat made simple. The goal is to give the user the best and easiest experience in creating chat rooms.  It is a combination of javascript and python code using a collection of open source software and software tools. This collection is nginx or apache for a frontend. The frontend serves the webclient which is javascript using "Strophe":http://github.com/metajack/strophejs and JQuery. It also proxies to  "Punjab":http://github.com/tofu/punjab for the "BOSH":http://www.xmpp.org/extensions/xep-0124.html connection to connect to "XMPP":http://xmpp.org XMPP based servers. To tie it all together there is a small amount of "django":http://djangoproject.com. 
 
-*Features*
+h1 *Features*
 
-***
 
 HTML/javascript client
 Themable (all UI is in one html file)
@@ -16,9 +15,8 @@ DNS named rooms (ie http://speeqers.speeqe.com will go to the room speeqers@chat
 Ability to connect to federated XMPP servers and chat rooms. 
 
 
-*Downloads*
+h1 *Downloads*
 
-***
 
 Download the latest code in the Git repository.
 <pre><code>
@@ -35,9 +33,8 @@ The master branch is also available for download without git.
 
 
 
-*Speeqe-based appliance*
+h1 *Speeqe-based appliance*
 
-***
 
 An appliance is a pre-packaged server that allows users to skip manual installation of Speeqe and its dependencies, and instead deploy a self-contained, ready-to-use system that requires little to no setup.
 
@@ -45,22 +42,17 @@ An appliance is a pre-packaged server that allows users to skip manual installat
 
 
 
-*Documentation*
+h1 *Documentation*
 
-***
 
-SpeeqeSetup
-Setting up the full installation of speeqe.
-SpeeqeThemes
-Documentation on how the speeqe themes work.
-SpeeqeSetupJavaScriptOnly
-Setup to use only javascript and none of the other requirements.
+"SpeeqeSetup":https://github.com/thepug/Speeqe/wiki/SpeeqeSetup - Setting up the full installation of speeqe.
+"SpeeqeThemes":https://github.com/thepug/Speeqe/wiki/SpeeqeThemes - Documentation on how the speeqe themes work.
+"SpeeqeSetupJavaScriptOnly":https://github.com/thepug/Speeqe/wiki/SpeeqeSetupJavaScriptOnly - Setup to use only javascript and none of the other requirements.
 
 
 
-*Bug Reports, Contributing and Feedback*
+h1 *Bug Reports, Contributing and Feedback*
 
-***
 
 Bugs and Feedback can be reported by clicking on "Issues":https://github.com/thepug/Speeqe/issues in the navigation bar above. Please be as detailed as possible when submitting tickets. 
 
