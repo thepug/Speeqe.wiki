@@ -5,14 +5,14 @@ h1. *Welcome to Speeqe*
 h1. *Features*
 
 
-HTML/javascript client
-Themable (all UI is in one html file)
-Inline images.
-Inline youtube videos.
-Kick,ban,unban support.
-Room configuration.
-DNS named rooms (ie http://speeqers.speeqe.com will go to the room speeqers@chat.speeqe.com)
-Ability to connect to federated XMPP servers and chat rooms. 
+* HTML/javascript client
+* Themable (all UI is in one html file)
+* Inline images.
+* Inline youtube videos.
+* Kick,ban,unban support.
+* Room configuration.
+* DNS named rooms (ie http://speeqers.speeqe.com will go to the room speeqers@chat.speeqe.com)
+* Ability to connect to federated XMPP servers and chat rooms. 
 
 
 h1. *Downloads*
