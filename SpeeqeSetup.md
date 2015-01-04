@@ -36,7 +36,7 @@ management for any XMPP account.
 And of course, download Speeqe. For now you can use what is in git.
 
 	
-	git clone git://code.stanziq.com/speeqe
+	git clone https://github.com/thepug/Speeqe.git
 	
 
 # Frontend
@@ -48,10 +48,9 @@ In your speeqe directory this is named 'speeqe/webroot'
 The quick setup for simple xmmp/muc usage follows:
 
 The javascript library simply needs to be web accessible and at the url,
-http://yourwebsite/speeqewebclient/.  The speeqe.com setup has a symlink  of /usr/local/var/www/speeqewebclient to /usr/local/src/speeqe/speeqeweb/webroot
+http://yourwebsite/speeqewebclient/.  The speeqe.com setup had a symlink  of /usr/local/var/www/speeqewebclient to /usr/local/src/speeqe/speeqeweb/webroot
 
-At speeqe.com we use nginx to serve this
-portion of the site. Here is the configuration example:
+Use nginx to serve this portion of the site. Here is the configuration example:
 	
 	location ~ ^/(speeqewebclient/scripts)/ {
 	                # serve static files
@@ -158,7 +157,7 @@ Edit local_settings.py to
 point to your database. Add the settings from local_settings.py.dist to your
 local_settings.py file.
 
-Example [local_settings.py.dist](http://code.stanziq.com/cgit/speeqe/speeqe/tree/speeqeweb/local_settings.py.dist)
+Example [local_settings.py.dist](https://github.com/thepug/Speeqe/blob/master/speeqeweb/local_settings.py.dist)
 
 Sync/Install your database
 
@@ -174,7 +173,7 @@ For more information about running django see http://www.djangoproject.com/docum
 
 You can use any BOSH connection manager you like, but this guide will describe how to set up Punjab. 
 
-http://code.stanziq.com/punjab 
+https://github.com/twonds/punjab
 
 The following .tac file is what you will need :
 
@@ -220,7 +219,7 @@ URL domain named rooms are using urls to access rooms.
 
 For example:  
 
-http://speeqers.speeqe.com will go to the room speeqers
+http://speeqers.yourdomain.com will go to the room speeqers
 
 
 You can use any DNS server that supports wildcard CNAMEs to configure Speeqe to have domain named rooms.
