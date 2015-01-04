@@ -1,4 +1,4 @@
-The speeqe theme is the html/css file that contains all the look and feel of your speeqe room.  The roster items, message posts, and chat layout are all in this file.  The only thing that is unchangeable is the speeqe dashboard at the top of the speeqe user interface.  It is helpful to have knowlede of HTML and CSS in order to change your speeqe theme.   All html elements that are styled to be 'display:none;' should remain that way.  The latest default theme can be found at http://www.speeqe.com/speeqewebclient/test_client.html.
+The speeqe theme is the html/css file that contains all the look and feel of your speeqe room.  The roster items, message posts, and chat layout are all in this file.  The only thing that is unchangeable is the speeqe dashboard at the top of the speeqe user interface.  It is helpful to have knowlede of HTML and CSS in order to change your speeqe theme.   All html elements that are styled to be 'display:none;' should remain that way.  The latest default theme can be found at https://github.com/thepug/Speeqe/blob/master/speeqeweb/webroot/test_client.html.
 
 This is an example of the tweeqe (twitter look a like) theme.  The entire file is displayed below, but I'll describe the smaller important parts after. 
 
@@ -309,7 +309,6 @@ This is an example of the tweeqe (twitter look a like) theme.  The entire file i
 	        <ul id="menu">
 	          <li></li>
 	        </ul>
-	        <a href="http://www.speeqe.com" target="_blank"><img alt="tweeqe" src="/images/tweeqe_theme/tweeqe.png" /></a>
 	        <div class="clear">
 	        </div>
 	      </div>
@@ -386,9 +385,6 @@ This is an example of the tweeqe (twitter look a like) theme.  The entire file i
 	            </div>
 	            </li>
 	          </ul>
-	          <p>
-	            <a href="http://www.speeqe.com" target="_blank"><img alt="speeqe" src="/images/tweeqe_theme/speeqepowered.png" /></a>
-	          </p>
 	        </div>
 	      </div>
 	    </div>
