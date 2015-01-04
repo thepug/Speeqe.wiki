@@ -20,17 +20,10 @@ h1. *Downloads*
 
 Download the latest code in the Git repository.
 <pre><code>
-git clone git://code.stanziq.com/speeqe
+git clone https://github.com/thepug/Speeqe.git
 </code></pre>
 
 NOTE: Installing from Git is not installing something unstable. The master branch will always be stable. For new tickets a branch has to be created and reviewed before merging into master. There will be CodingGuidelines soon.
-The master branch is also available for download without git. 
- * http://code.stanziq.com/cgit/speeqe/speeqe/snapshot/speeqe-master.zip
-
- * http://code.stanziq.com/cgit/speeqe/speeqe/snapshot/speeqe-master.tar.gz
-
- * http://code.stanziq.com/cgit/speeqe/speeqe/snapshot/speeqe-master.tar.bz2
-
 
 
 h1. *Speeqe-based appliance*
