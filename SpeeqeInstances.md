@@ -26,6 +26,7 @@
 
 <!---
 Offline Speeqe Servers
+http://3bytes.in/
 http://chat.doyst.com/
 http://chat.jabber.virtuemart.net/
 http://chat-r4.marqueeworld.net/
