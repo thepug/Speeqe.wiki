@@ -4,6 +4,8 @@
 
 * [**chat.peekawoo.com**](http://chat.peekawoo.com/)
 
+* [**chat.x.support**](http://chat.x.support/)
+
 <!---
 * [**www.chatfags.com**](http://chatfags.com/)
 -->
