@@ -2,6 +2,8 @@
 
 * [**chat.ownclub.net**](http://chat.ownclub.net/)
 
+* [**chat.peekawoo.com**](http://chat.peekawoo.com/)
+
 <!---
 * [**www.chatfags.com**](http://chatfags.com/)
 -->
