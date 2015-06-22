@@ -8,8 +8,16 @@
 * [**www.chatfags.com**](http://chatfags.com/)
 -->
 
+* [**chatserver1.mailshelter.com**](http://chatserver1.mailshelter.com/)
+
+* [**chatserver2.webservio.net**](http://chatserver2.webservio.net/)
+
 * [**www.csmobility.info**](http://www.csmobility.info/)
 
 * [**www.cwim.me**](https://www.cwim.me/)
 
 * [**www.mydirec.com**](http://www.mydirec.com/)
+
+* [**ropers.metro.polri.go.id**](http://http://ropers.metro.polri.go.id/)
+
+* [**simappserver.com**](http://simappserver.com/)
