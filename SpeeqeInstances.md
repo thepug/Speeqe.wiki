@@ -2,8 +2,6 @@
 
 * [**chat.ownclub.net**](http://chat.ownclub.net/)
 
-* [**chat-r4.marqueeworld.net**](http://chat-r4.marqueeworld.net/)
-
 <!---
 * [**www.chatfags.com**](http://chatfags.com/)
 -->
@@ -21,3 +19,13 @@
 * [**ropers.metro.polri.go.id**](http://http://ropers.metro.polri.go.id/)
 
 * [**simappserver.com**](http://simappserver.com/)
+
+<!---
+Offline Speeqe Servers
+http://chat.doyst.com/
+http://chat.jabber.virtuemart.net/
+http://chat-r4.marqueeworld.net/
+http://chat.rozzo.nl/
+http://www.mydirec.com/
+http://thedew.net/
+-->
