@@ -1,8 +1,9 @@
+* [**speeqe.com**](https://speeqe.com/)
+
 * [**chat.netsolir.com**](http://chat.netsolir.com/)
 
 <!---
 Offline Speeqe Servers
-https://speeqe.com/
 http://chat.ownclub.net/
 http://chat.peekawoo.com/
 http://chat.x.support/
