@@ -1,4 +1,10 @@
-* [**speeqe.com**](https://speeqe.com/)
+# Introduction
+
+Speeqe is the only XMPP client I know that provides an easy way to directly login, anonymously or by JID, into a group chat (MUC).
+
+_The potential of Speeqe is immense for communities, offices, organizations, e-commerce, customer support etc._
+
+* [**speeqe.com**](https://speeqe.com/) (demo)
 
 * [**chat.netsolir.com**](http://chat.netsolir.com/)
 
